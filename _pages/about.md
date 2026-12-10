@@ -19,7 +19,9 @@ social: true # includes social icons at the bottom of the page
 
 Hi! I'm Alireza, a first year PhD student at the University of Alberta, working under the supervision of [Csaba Szepesvári](https://sites.ualberta.ca/~szepesva/). I obtained my MSc's in computing science supervised by [James Wright](https://jrwright.info/) at University of Alberta. I completed my Bachelor's degree in Electrical Engineering with a minor in Mathematics at Sharif University of Technology in Iran.
 
-I am interested in the theory of sequential decision-making under uncertainty, and more specifically in making connections between reinforcement learning theory and game-theoretic ideas. This implies working in the intersection of RL theory, Game Theory, and Online Learning. I'm also a fan of Statistical Learning, and Mechanism Design.
+I am interested in the theory of sequential decision-making under uncertainty, and more specifically in making connections between reinforcement learning theory and game-theoretic ideas.  I'm also a fan of Statistical Learning, and Mechanism Design.
+
+My research focuses on sequential decision-making under uncertainty, particularly on connecting reinforcement learning theory with game-theoretic ideas. I have worked on offline and interactive imitation learning, average-reward RL, learning in repeated games, and bandits. Beyond these, I am interested in mechanism design, statistical learning theory, the interplay between information theory and statistics. I have recently been applying tools from RL theory and game theory to AI alignment.
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
