@@ -17,7 +17,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Hi! I'm Alireza, a first year PhD student at the University of Alberta, working under the supervision of [Csaba Szepesvári](https://sites.ualberta.ca/~szepesva/). I obtained my MSc's in computing science supervised by [James Wright](https://jrwright.info/) at University of Alberta. I completed my Bachelor's degree in Electrical Engineering with a minor in Mathematics at Sharif University of Technology in Iran.
+Hi! I'm Alireza, a first-year PhD student at the University of Alberta, working under the supervision of [Csaba Szepesvári](https://sites.ualberta.ca/~szepesva/). I obtained my M.Sc. in Computing Science supervised by [James Wright](https://jrwright.info/) at the University of Alberta. I completed my Bachelor's degree in Electrical Engineering with a minor in Mathematics at Sharif University of Technology in Iran.
 
 My research focuses on sequential decision-making under uncertainty, particularly on connecting reinforcement learning theory with game-theoretic ideas. I have worked on offline and interactive imitation learning, average-reward RL, learning in repeated games, and bandits. Beyond these, I am interested in mechanism design, statistical learning theory, the interplay between information theory and statistics. I have recently been applying tools from RL theory and game theory to AI alignment.
 
