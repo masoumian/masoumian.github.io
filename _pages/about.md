@@ -10,7 +10,7 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Email: amasoumi@ualberta.ca</p>
-  # <p> UCOMM Building, University of Alberta, Edmonton, Canada</p>
+    <p>Office: UCOMM 5-098, University of Alberta, Edmonton, Canada</p>
 
 news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
@@ -18,8 +18,6 @@ social: true # includes social icons at the bottom of the page
 ---
 
 Hi! I'm Alireza, a first year PhD student at the University of Alberta, working under the supervision of [Csaba Szepesvári](https://sites.ualberta.ca/~szepesva/). I obtained my MSc's in computing science supervised by [James Wright](https://jrwright.info/) at University of Alberta. I completed my Bachelor's degree in Electrical Engineering with a minor in Mathematics at Sharif University of Technology in Iran.
-
-I am interested in the theory of sequential decision-making under uncertainty, and more specifically in making connections between reinforcement learning theory and game-theoretic ideas. I'm also a fan of Statistical Learning, and Mechanism Design.
 
 My research focuses on sequential decision-making under uncertainty, particularly on connecting reinforcement learning theory with game-theoretic ideas. I have worked on offline and interactive imitation learning, average-reward RL, learning in repeated games, and bandits. Beyond these, I am interested in mechanism design, statistical learning theory, the interplay between information theory and statistics. I have recently been applying tools from RL theory and game theory to AI alignment.
 
